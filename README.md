@@ -146,6 +146,7 @@ The project demonstrates practical skills in data analytics, Python programming,
 Kanchan Biswas
 
 GitHub: https://github.com/kanchanbiswas058
+
 LinkedIn: https://www.linkedin.com/in/kanchan-biswas-44988122a/
 
 **Tools:** Python | SQL | Machine Learning | Streamlit
