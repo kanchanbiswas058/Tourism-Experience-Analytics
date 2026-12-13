@@ -143,7 +143,9 @@ Successfully developed an end-to-end tourism analytics solution combining data c
 The project demonstrates practical skills in data analytics, Python programming, SQL, machine learning, and data visualization.
 
 ## Author
+Kanchan Biswas
 
-**Data Analytics & Machine Learning Project**
+GitHub: https://github.com/kanchanbiswas058
+LinkedIn: https://www.linkedin.com/in/kanchan-biswas-44988122a/
 
 **Tools:** Python | SQL | Machine Learning | Streamlit
