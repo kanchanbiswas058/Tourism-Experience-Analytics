@@ -10,7 +10,7 @@ st.set_page_config(
 )
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-DATA_PATH = os.path.join(BASE, "Cleaned_Data", "Tourism_Final_Analysis.csv")
+DATA_PATH = os.path.join(BASE, "Tourism_Final_Analysis.csv")
 
 @st.cache_data
 def load_data():
