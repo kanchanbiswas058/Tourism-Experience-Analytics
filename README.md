@@ -1,152 +1,120 @@
-# Tourism Experience Analytics: Classification, Prediction & Recommendation System
+# 🌍 Tourism Experience Analytics
 
 ## Project Overview
 
-Tourism Experience Analytics is an end-to-end data analytics and machine learning project designed to analyze tourism visitor behavior, predict attraction ratings, classify visitor preferences, and recommend tourist attractions based on historical ratings.
+Tourism Experience Analytics is an end-to-end Data Analytics and Machine Learning project designed to understand tourist behaviour, attraction performance, visitor preferences, and tourism trends.
 
-The project uses Python, SQL, Machine Learning, and Streamlit to transform raw tourism data into meaningful insights and interactive predictions.
+The project uses historical tourism transaction and visitor data to perform data cleaning, exploratory data analysis, SQL analysis, machine learning, and interactive dashboard development.
 
-## Objectives
+## 🚀 Live Dashboard
 
-- Analyze tourism transactions and visitor behavior.
-- Identify popular tourist attractions and categories.
-- Understand visitor ratings and seasonal patterns.
-- Predict attraction ratings using Regression.
-- Classify visitor visit modes using Machine Learning.
-- Recommend attractions based on category and historical ratings.
-- Build an interactive Streamlit application.
+**[Click here to view the Tourism Experience Analytics Dashboard](https://kanchanbiswas058-tourism-experience-analytics-app-rcsmux.streamlit.app)**
 
-## Technologies Used
+## 🎯 Project Objectives
 
-| Technology | Purpose |
-|---|---|
-| Python | Data analysis and machine learning |
-| Pandas & NumPy | Data cleaning and manipulation |
-| Matplotlib & Seaborn | Exploratory data visualization |
-| SQL (SQLite) | Data querying and analysis |
-| Scikit-learn | Machine learning models |
-| Streamlit | Interactive web application |
-| Google Colab | Development environment |
+- Analyze tourist distribution across continents and regions.
+- Identify popular tourist attractions.
+- Understand visitor preferences and visit modes.
+- Evaluate attraction ratings and category performance.
+- Analyze year-wise tourism trends.
+- Predict attraction ratings using machine learning.
+- Classify visitor visit-mode preferences.
 
-## Dataset Description
+## 🛠️ Tools and Technologies
 
-The project uses tourism-related datasets containing information about:
+- Python
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- SQL (SQLite)
+- Scikit-learn
+- Streamlit
+- Google Colab
+- GitHub
 
-- Transactions
-- Users
-- Tourist attractions
-- Cities
-- Countries
-- Regions
-- Continents
-- Visit modes
-- Attraction categories
+## 📂 Project Components
 
-**Transaction records:** 52,930
+1. Data Collection and Exploration
+2. Data Cleaning and Preprocessing
+3. Exploratory Data Analysis (EDA)
+4. SQL Analysis
+5. Machine Learning
+6. Interactive Streamlit Dashboard
 
-**Unique users:** 33,530
+## 📊 Key Analysis
 
-**Attractions with transaction history:** 30
+The project explores:
 
-## Project Workflow
-
-### 1. Data Cleaning and Preparation
-- Handled missing values and inconsistent entries.
-- Checked and removed duplicate records where necessary.
-- Standardized attraction categories.
-- Validated relationships between datasets.
-- Prepared clean datasets for analysis.
-
-### 2. Exploratory Data Analysis (EDA)
-
-Performed analysis to understand:
-
-- Year-wise and month-wise tourism trends.
-- Visitor ratings distribution.
-- Visit mode distribution.
-- Most popular tourist attractions.
-- Attraction category performance.
 - Visitor distribution by continent.
-- Average ratings across visit modes.
+- Most popular tourist attractions.
+- Average ratings by attraction category.
+- Visitor distribution by visit mode.
+- Year-wise tourism trends.
 
-### 3. SQL Analysis
+## 🤖 Machine Learning
 
-Used SQLite to perform:
-- SELECT and WHERE queries.
-- GROUP BY and ORDER BY.
-- Aggregate functions such as COUNT and AVG.
-- JOIN operations.
-- Tourism transaction and attraction analysis.
+Two machine learning models were developed:
 
-### 4. Machine Learning
+**1. Rating Prediction – Random Forest Regressor**
+- R² Score: 0.069
+- MAE: 0.730
 
-**A. Regression – Attraction Rating Prediction**
+**2. Visit Mode Classification – Random Forest Classifier**
+- Accuracy: 40.6%
+- Weighted F1 Score: 0.418
 
-- Algorithm: Random Forest Regressor
-- Target: Attraction Rating
-- Evaluation metrics:
-  - MAE: 0.736
-  - RMSE: 0.945
-  - R² Score: 0.051
+The models show limited predictive performance, indicating opportunities for improvement through additional features and model optimization.
 
-**B. Classification – Visit Mode Prediction**
+## 📈 Dashboard Features
 
-- Algorithm: Random Forest Classifier
-- Target: Visit Mode
-- Evaluation metrics:
-  - Accuracy: 31.3%
-  - Macro F1-score: 0.26
-  - Weighted F1-score: 0.34
+The interactive Streamlit dashboard includes:
 
-The classification dataset had an imbalanced target distribution. The model showed better macro F1-score than the majority-class baseline, although overall predictive performance remains limited.
+- Total Visits
+- Unique Visitors
+- Total Attractions
+- Average Rating
+- Top 10 Popular Attractions
+- Visitor Distribution by Visit Mode
+- Average Rating by Category
+- Year-wise Tourism Trends
+- Interactive filters for year, visit mode, and attraction category
+- Tourism data overview
 
-### 5. Recommendation System
+## ▶️ Run the Project Locally
 
-Developed a category-based attraction recommendation system using:
+Clone the repository:
 
-- Average attraction ratings.
-- Total visitor counts.
-- Attraction categories.
+```bash
+git clone https://github.com/kanchanbiswas058/Tourism-Experience-Analytics.git
+```
 
-The system ranks attractions based on historical ratings and visitor counts.
+Navigate to the project folder:
 
-### 6. Streamlit Application
+```bash
+cd Tourism-Experience-Analytics
+```
 
-Developed an interactive application with four sections:
+Install dependencies:
 
-1. **Overview:** Key project statistics and dataset overview.
-2. **Tourism Analytics:** Interactive charts and tourism insights.
-3. **ML Predictions:** Attraction rating and visit mode predictions.
-4. **Recommendations:** Category-based tourist attraction recommendations.
+```bash
+pip install -r requirements.txt
+```
 
-## Key Insights
+Run the Streamlit application:
 
-- The average visitor rating was 4.16 out of 5.
-- Approximately 79.16% of visitors gave ratings of 4 or 5.
-- Couples represented the largest visit-mode group.
-- August recorded the highest number of visits.
-- Sacred Monkey Forest Sanctuary was the most visited attraction in the transaction dataset.
-- Water Parks recorded an average rating of 4.65.
+```bash
+streamlit run app.py
+```
 
-## Limitations
+## 📁 Repository
 
-- The regression model has limited explanatory power.
-- Visit mode classification is affected by class imbalance.
-- Only 30 attractions had transaction history, limiting recommendation coverage.
-- The recommendation system is category-based, not personalized.
-- Sparse records in recent years limit reliable trend interpretation.
+[GitHub – Tourism Experience Analytics](https://github.com/kanchanbiswas058/Tourism-Experience-Analytics)
 
-## Project Outcome
+## 👩‍💻 Author
 
-Successfully developed an end-to-end tourism analytics solution combining data cleaning, exploratory analysis, SQL, machine learning, recommendation logic, and an interactive Streamlit application.
+**Kanchan Biswas**
 
-The project demonstrates practical skills in data analytics, Python programming, SQL, machine learning, and data visualization.
+Data Analytics | Python | SQL | Power BI | Machine Learning | Streamlit
 
-## Author
-Kanchan Biswas
+---
 
-GitHub: https://github.com/kanchanbiswas058
-
-LinkedIn: https://www.linkedin.com/in/kanchan-biswas-44988122a/
-
-**Tools:** Python | SQL | Machine Learning | Streamlit
+*This project was developed as part of a Data Analytics internship project.*
